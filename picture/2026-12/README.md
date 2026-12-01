@@ -1,8 +1,8 @@
 ## Bing Wallpaper (2026-12)
 
-![Featured Image](https://cn.bing.com/th?id=OHR.QuiraingSkye_EN-US6751305839_UHD.jpg&w=1000)
+![Featured Image](https://cn.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_UHD.jpg&w=1000)
 
-**Featured Image:** [The Quiraing, Trotternish, Isle of Skye, Scotland (© Matt Anderson Photography/Getty Images)](https://cn.bing.com/th?id=OHR.QuiraingSkye_EN-US6751305839_UHD.jpg)
+**Featured Image:** [Emperor penguins, Queen Maud Land, Antarctica (© Stefan Christmann/Nature Picture Library)](https://cn.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_UHD.jpg)
 
 ---
 
@@ -10,4 +10,4 @@
 
 |      |      |      |
 | :----: | :----: | :----: |
-|![](https://cn.bing.com/th?id=OHR.QuiraingSkye_EN-US6751305839_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)2026-12-01 [download 4k](https://cn.bing.com/th?id=OHR.QuiraingSkye_EN-US6751305839_UHD.jpg)|
+|![](https://cn.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)2026-12-02 [download 4k](https://cn.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_UHD.jpg)|![](https://cn.bing.com/th?id=OHR.QuiraingSkye_EN-US6751305839_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)2026-12-01 [download 4k](https://cn.bing.com/th?id=OHR.QuiraingSkye_EN-US6751305839_UHD.jpg)|
