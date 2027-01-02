@@ -1,8 +1,8 @@
 ## Bing Wallpaper (2027-01)
 
-![Featured Image](https://cn.bing.com/th?id=OHR.TreeLions_EN-US3182095366_UHD.jpg&w=1000)
+![Featured Image](https://cn.bing.com/th?id=OHR.BlancMassif_EN-US4101528511_UHD.jpg&w=1000)
 
-**Featured Image:** [Lions resting in a tree, Serengeti National Park, Tanzania (© Photoservice/Getty Images Plus)](https://cn.bing.com/th?id=OHR.TreeLions_EN-US3182095366_UHD.jpg)
+**Featured Image:** [Mont Blanc massif reflected in Lacs des Chéserys, Chamonix, Haute Savoie, France (© Roberto Moiola/Getty Images)](https://cn.bing.com/th?id=OHR.BlancMassif_EN-US4101528511_UHD.jpg)
 
 ---
 
@@ -10,4 +10,4 @@
 
 |      |      |      |
 | :----: | :----: | :----: |
-|![](https://cn.bing.com/th?id=OHR.TreeLions_EN-US3182095366_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)2027-01-02 [download 4k](https://cn.bing.com/th?id=OHR.TreeLions_EN-US3182095366_UHD.jpg)|![](https://cn.bing.com/th?id=OHR.LondonNYE_EN-US8154555850_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)2027-01-01 [download 4k](https://cn.bing.com/th?id=OHR.LondonNYE_EN-US8154555850_UHD.jpg)|
+|![](https://cn.bing.com/th?id=OHR.BlancMassif_EN-US4101528511_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)2027-01-03 [download 4k](https://cn.bing.com/th?id=OHR.BlancMassif_EN-US4101528511_UHD.jpg)|![](https://cn.bing.com/th?id=OHR.TreeLions_EN-US3182095366_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)2027-01-02 [download 4k](https://cn.bing.com/th?id=OHR.TreeLions_EN-US3182095366_UHD.jpg)|![](https://cn.bing.com/th?id=OHR.LondonNYE_EN-US8154555850_UHD.jpg&pid=hp&w=384&h=216&rs=1&c=4)2027-01-01 [download 4k](https://cn.bing.com/th?id=OHR.LondonNYE_EN-US8154555850_UHD.jpg)|
